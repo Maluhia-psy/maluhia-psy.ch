@@ -9,6 +9,10 @@
 <title>Psicóloga online en español · Maluhia · Primera sesión gratis</title>
 <meta name="description" content="Psicóloga y neuropsicóloga online en español e inglés. Ansiedad, depresión, TDAH en adultos, burnout, migración y postparto. Primera sesión gratis.">
 <link rel="canonical" href="https://maluhia-psy.ch/">
+<link rel="alternate" hreflang="es" href="https://maluhia-psy.ch/">
+<link rel="alternate" hreflang="en" href="https://maluhia-psy.ch/en/">
+<link rel="alternate" hreflang="fr" href="https://maluhia-psy.ch/fr/">
+<link rel="alternate" hreflang="x-default" href="https://maluhia-psy.ch/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maluhia-psy.ch/">
 <meta property="og:site_name" content="Maluhia">
@@ -28,6 +32,10 @@
   "image": "https://maluhia-psy.ch/img/maluhia-og.jpg",
   "email": "info@maluhia-psy.ch",
   "telephone": "+41794012540",
+  "sameAs": [
+    "https://www.instagram.com/maluhia.psy",
+    "https://www.psico.org/centro-66262"
+  ],
   "areaServed": [{"@type": "Country", "name": "Switzerland"}, "Worldwide"],
   "availableLanguage": [
     "Spanish",
@@ -63,6 +71,71 @@
   }
 }
 </script>
+<script type="application/ld+json" id="faq-ld">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la terapia online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nos vemos por videollamada con Google Meet. Solo necesitas conexión a internet y un sitio tranquilo donde puedas hablar con libertad. Te ahorras desplazamientos y puedes conectarte desde casa, estés en el país que estés."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo hacer terapia contigo si vivo en otro país?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Atiendo online a personas hispanohablantes de cualquier país. Al reservar, los horarios te aparecen en tu zona horaria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué idiomas son las sesiones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En español o en inglés. Si te resulta más fácil, también puedes expresarte en francés."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo es la primera sesión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dura 30 minutos y es gratuita. Sirve para conocernos, que me cuentes qué te trae y ver si encajamos. No te compromete a nada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Con qué temas trabajas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ansiedad, depresión, estrés y burnout, TDAH en adultos, duelo migratorio y adaptación a otro país, maternidad y postparto, burnout parental, autoestima, relaciones y cambios vitales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Lo que cuento es confidencial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Todo lo que hablamos queda entre tú y yo, bajo secreto profesional. En la política de privacidad te explico cómo cuido tus datos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Y si estoy pasando por una crisis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La terapia online no es un servicio de urgencias. Si estás en peligro o piensas en hacerte daño, llama al 112. En España tienes también el 024 y en Suiza La Main Tendue (143), los dos atienden las 24 horas."
+      }
+    }
+  ]
+}
+</script>
 <style>
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
@@ -83,7 +156,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem
 .nav-links a:hover{color:var(--sage)}
 .nav-right{display:flex;align-items:center;gap:14px}
 .lang-sw{display:flex;align-items:center;gap:5px}
-.lang-btn{background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;letter-spacing:.1em;padding:3px 4px;color:var(--muted);transition:color .2s}
+.lang-btn{background:none;border:none;cursor:pointer;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;letter-spacing:.1em;padding:3px 4px;color:var(--muted);transition:color .2s}
 .lang-btn.active{color:var(--sage);border-bottom:1.5px solid var(--sage)}
 .lang-sep{color:var(--border);font-size:14px;user-select:none}
 .nav-cta{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:9px 20px;background:var(--sage);color:#fff;border:none;border-radius:2px;cursor:pointer;text-decoration:none;transition:background .2s}
@@ -321,11 +394,11 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
   </ul>
   <div class="nav-right">
     <div class="lang-sw">
-      <button class="lang-btn active" data-lang="es" onclick="setLang('es')">ES</button>
+      <a class="lang-btn active" data-lang="es" href="/" hreflang="es" lang="es">ES</a>
       <span class="lang-sep">|</span>
-      <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+      <a class="lang-btn" data-lang="en" href="/en/" hreflang="en" lang="en">EN</a>
       <span class="lang-sep">|</span>
-      <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
+      <a class="lang-btn" data-lang="fr" href="/fr/" hreflang="fr" lang="fr">FR</a>
     </div>
     <a class="nav-cta" href="#reservar" id="n-cta">Reservar sesión</a>
     <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Menú" aria-expanded="false" aria-controls="nav-links" onclick="toggleNav()"><span></span><span></span><span></span></button>
@@ -582,10 +655,18 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
     <h2 class="s-title" id="blog-title">Reflexiones y recursos<br><em>para acompañarte</em></h2>
     <div class="s-div"></div>
     <div class="blog-grid">
-      <a class="blog-card blog-card-new" href="blog/burnout-parental/" data-href-es="blog/burnout-parental/" data-href-en="en/blog/parental-burnout/" data-href-fr="fr/blog/burn-out-parental/">
+      <a class="blog-card blog-card-new" href="blog/psicologo-en-espanol-en-suiza/" data-href-es="blog/psicologo-en-espanol-en-suiza/" data-href-en="en/blog/therapy-in-your-language-switzerland/" data-href-fr="fr/blog/therapie-dans-sa-langue-suisse/">
+        <div class="blog-card-img"><img src="img/blog/psicologo-en-espanol-en-suiza-card.jpg" alt="Surfistas esperando olas en el mar al amanecer" loading="lazy" width="800" height="400"></div>
+        <div class="blog-card-body">
+          <p class="blog-tag" id="blog6-tag">Nuevo · Leer artículo</p>
+          <p class="blog-ttl" id="blog6-ttl">Psicólogo en español en Suiza: cómo encontrarlo y qué cubre el seguro</p>
+          <p class="blog-desc" id="blog6-desc">Por qué ayuda hablar en tu idioma, qué cubre el seguro básico, dónde buscar y en qué fijarte. Sin letra pequeña.</p>
+        </div>
+      </a>
+      <a class="blog-card" href="blog/burnout-parental/" data-href-es="blog/burnout-parental/" data-href-en="en/blog/parental-burnout/" data-href-fr="fr/blog/burn-out-parental/">
         <div class="blog-card-img"><img src="img/blog/burnout-parental-card.jpg" alt="Hombre sentado en un sofá con la mano en la frente, agotado" loading="lazy" width="800" height="400"></div>
         <div class="blog-card-body">
-          <p class="blog-tag" id="blog5-tag">Nuevo · Leer artículo</p>
+          <p class="blog-tag" id="blog5-tag">Leer artículo</p>
           <p class="blog-ttl" id="blog5-ttl">Burnout parental: cuando ya no puedes más</p>
           <p class="blog-desc" id="blog5-desc">Cuando criar te deja sin nada y encima te sientes culpable. Qué es el burnout parental y por qué pesa más cuando crías lejos de casa.</p>
         </div>
@@ -640,6 +721,45 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
     <p class="book-body" id="book-body">Elige el día y la hora que mejor te vengan. Los horarios aparecen en tu zona horaria y recibirás el enlace de Google Meet por correo.</p>
     <a class="btn-p" href="https://calendar.app.google/Pngg1ZBwZ26bki3w8" target="_blank" rel="noopener" id="book-btn">Ver horarios disponibles</a>
     <p class="book-note" id="book-note">Si prefieres escribirme antes, más abajo tienes el formulario.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="sec">
+  <div class="inner">
+    <p class="s-tag" id="faq-tag">Preguntas frecuentes</p>
+    <h2 class="s-title" id="faq-title">Lo que más<br><em>me preguntan</em></h2>
+    <div class="s-div"></div>
+    <div class="acc" style="margin-top:0">
+      <details class="acc-item">
+        <summary><span id="faq1-q">¿Cómo funciona la terapia online?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p id="faq1-a">Nos vemos por videollamada con Google Meet. Solo necesitas conexión a internet y un sitio tranquilo donde puedas hablar con libertad. Te ahorras desplazamientos y puedes conectarte desde casa, estés en el país que estés.</p>
+      </details>
+      <details class="acc-item">
+        <summary><span id="faq2-q">¿Puedo hacer terapia contigo si vivo en otro país?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p id="faq2-a">Sí. Atiendo online a personas hispanohablantes de cualquier país. Al reservar, los horarios te aparecen en tu zona horaria.</p>
+      </details>
+      <details class="acc-item">
+        <summary><span id="faq3-q">¿En qué idiomas son las sesiones?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p id="faq3-a">En español o en inglés. Si te resulta más fácil, también puedes expresarte en francés.</p>
+      </details>
+      <details class="acc-item">
+        <summary><span id="faq4-q">¿Cómo es la primera sesión?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p id="faq4-a">Dura 30 minutos y es gratuita. Sirve para conocernos, que me cuentes qué te trae y ver si encajamos. No te compromete a nada.</p>
+      </details>
+      <details class="acc-item">
+        <summary><span id="faq5-q">¿Con qué temas trabajas?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p id="faq5-a">Ansiedad, depresión, estrés y burnout, TDAH en adultos, duelo migratorio y adaptación a otro país, maternidad y postparto, burnout parental, autoestima, relaciones y cambios vitales.</p>
+      </details>
+      <details class="acc-item">
+        <summary><span id="faq6-q">¿Lo que cuento es confidencial?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p id="faq6-a">Sí. Todo lo que hablamos queda entre tú y yo, bajo secreto profesional. En la política de privacidad te explico cómo cuido tus datos.</p>
+      </details>
+      <details class="acc-item">
+        <summary><span id="faq7-q">¿Y si estoy pasando por una crisis?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p id="faq7-a">La terapia online no es un servicio de urgencias. Si estás en peligro o piensas en hacerte daño, llama al 112. En España tienes también el 024 y en Suiza La Main Tendue (143), los dos atienden las 24 horas.</p>
+      </details>
+    </div>
   </div>
 </section>
 
@@ -761,7 +881,16 @@ var T = {
     blog1_tag:"Leer art\u00edculo", blog1_ttl:"TDAH en adultos: cuando por fin todo encaja", blog1_desc:"C\u00f3mo reconocer el TDAH en la edad adulta y por qu\u00e9 muchas personas llegan al diagn\u00f3stico despu\u00e9s de a\u00f1os sin entender qu\u00e9 pasaba.",
     blog2_tag:"Leer art\u00edculo", blog2_ttl:"Burnout: m\u00e1s all\u00e1 del cansancio", blog2_desc:"El agotamiento que no se va con vacaciones. C\u00f3mo identificar el burnout y los primeros pasos para recuperarte.",
     blog3_tag:"Leer art\u00edculo", blog3_ttl:"El duelo migratorio que nadie nombra", blog3_desc:"Dejar tu pa\u00eds no es solo un cambio de direcci\u00f3n. Es una p\u00e9rdida que merece ser reconocida y acompa\u00f1ada.",
-    blog5_tag:"Nuevo \u00b7 Leer art\u00edculo", blog5_ttl:"Burnout parental: cuando ya no puedes m\u00e1s", blog5_desc:"Cuando criar te deja sin nada y encima te sientes culpable. Qu\u00e9 es el burnout parental y por qu\u00e9 pesa m\u00e1s cuando cr\u00edas lejos de casa.",
+    faq_tag:"Preguntas frecuentes", faq_title:"Lo que m\u00e1s<br><em>me preguntan</em>",
+    faq1_q:"\u00bfC\u00f3mo funciona la terapia online?", faq1_a:"Nos vemos por videollamada con Google Meet. Solo necesitas conexi\u00f3n a internet y un sitio tranquilo donde puedas hablar con libertad. Te ahorras desplazamientos y puedes conectarte desde casa, est\u00e9s en el pa\u00eds que est\u00e9s.",
+    faq2_q:"\u00bfPuedo hacer terapia contigo si vivo en otro pa\u00eds?", faq2_a:"S\u00ed. Atiendo online a personas hispanohablantes de cualquier pa\u00eds. Al reservar, los horarios te aparecen en tu zona horaria.",
+    faq3_q:"\u00bfEn qu\u00e9 idiomas son las sesiones?", faq3_a:"En espa\u00f1ol o en ingl\u00e9s. Si te resulta m\u00e1s f\u00e1cil, tambi\u00e9n puedes expresarte en franc\u00e9s.",
+    faq4_q:"\u00bfC\u00f3mo es la primera sesi\u00f3n?", faq4_a:"Dura 30 minutos y es gratuita. Sirve para conocernos, que me cuentes qu\u00e9 te trae y ver si encajamos. No te compromete a nada.",
+    faq5_q:"\u00bfCon qu\u00e9 temas trabajas?", faq5_a:"Ansiedad, depresi\u00f3n, estr\u00e9s y burnout, TDAH en adultos, duelo migratorio y adaptaci\u00f3n a otro pa\u00eds, maternidad y postparto, burnout parental, autoestima, relaciones y cambios vitales.",
+    faq6_q:"\u00bfLo que cuento es confidencial?", faq6_a:"S\u00ed. Todo lo que hablamos queda entre t\u00fa y yo, bajo secreto profesional. En la pol\u00edtica de privacidad te explico c\u00f3mo cuido tus datos.",
+    faq7_q:"\u00bfY si estoy pasando por una crisis?", faq7_a:"La terapia online no es un servicio de urgencias. Si est\u00e1s en peligro o piensas en hacerte da\u00f1o, llama al 112. En Espa\u00f1a tienes tambi\u00e9n el 024 y en Suiza La Main Tendue (143), los dos atienden las 24 horas.",
+    blog6_tag:"Nuevo \u00b7 Leer art\u00edculo", blog6_ttl:"Psic\u00f3logo en espa\u00f1ol en Suiza: c\u00f3mo encontrarlo y qu\u00e9 cubre el seguro", blog6_desc:"Por qu\u00e9 ayuda hablar en tu idioma, qu\u00e9 cubre el seguro b\u00e1sico, d\u00f3nde buscar y en qu\u00e9 fijarte. Sin letra peque\u00f1a.",
+    blog5_tag:"Leer art\u00edculo", blog5_ttl:"Burnout parental: cuando ya no puedes m\u00e1s", blog5_desc:"Cuando criar te deja sin nada y encima te sientes culpable. Qu\u00e9 es el burnout parental y por qu\u00e9 pesa m\u00e1s cuando cr\u00edas lejos de casa.",
     blog4_tag:"Leer art\u00edculo", blog4_ttl:"Postparto lejos de casa: cuando no hay red", blog4_desc:"Ser madre en el extranjero sin tu familia cerca tiene un peso especial. Hablemos de lo que nadie cuenta del postparto como expatriada.",
     blog_coming:"M\u00e1s art\u00edculos en camino", blog_coming_sub:"Pronto encontrar\u00e1s aqu\u00ed reflexiones, recursos y art\u00edculos para acompa\u00f1arte en tu proceso.",
     book_tag:"Primera sesi\u00f3n gratuita", book_title:"Reserva tus<br><em>30 minutos</em>",
@@ -835,7 +964,16 @@ var T = {
     blog1_tag:"Read article", blog1_ttl:"ADHD in adults: when everything finally makes sense", blog1_desc:"How to recognise ADHD in adulthood and why many people reach diagnosis after years of not understanding what was happening.",
     blog2_tag:"Read article", blog2_ttl:"Burnout: beyond tiredness", blog2_desc:"The exhaustion that does not go away with holidays. How to identify burnout and the first steps to recover.",
     blog3_tag:"Read article", blog3_ttl:"The migration grief nobody talks about", blog3_desc:"Leaving your country is not just a change of address. It is a loss that deserves to be recognised and supported.",
-    blog5_tag:"New \u00b7 Read article", blog5_ttl:"Parental burnout: when you have nothing left", blog5_desc:"When raising children leaves you with nothing left, and you feel guilty on top of it. What parental burnout is and why it weighs more far from home.",
+    faq_tag:"FAQ", faq_title:"What people<br><em>often ask</em>",
+    faq1_q:"How does online therapy work?", faq1_a:"We meet by video call on Google Meet. All you need is an internet connection and a quiet place where you can talk freely. No travel, and you can join from home, wherever you live.",
+    faq2_q:"Can I have therapy with you if I live in another country?", faq2_a:"Yes. I work online with people in any country. When you book, the available times are shown in your time zone.",
+    faq3_q:"What languages are the sessions in?", faq3_a:"Spanish or English. If it\u2019s easier for you, you can also express yourself in French.",
+    faq4_q:"What is the first session like?", faq4_a:"It lasts 30 minutes and it\u2019s free. It\u2019s a chance to get to know each other, for you to tell me what brings you here and to see if we\u2019re a good fit. No commitment.",
+    faq5_q:"What do you work with?", faq5_a:"Anxiety, depression, stress and burnout, ADHD in adults, migration grief and adapting to a new country, motherhood and postpartum, parental burnout, self-esteem, relationships and life changes.",
+    faq6_q:"Is what I share confidential?", faq6_a:"Yes. Everything we talk about stays between us, under professional confidentiality. The privacy policy explains how I look after your data.",
+    faq7_q:"What if I\u2019m going through a crisis?", faq7_a:"Online therapy is not an emergency service. If you\u2019re in danger or thinking about harming yourself, call 112. In Switzerland you can also call La Main Tendue / Die Dargebotene Hand on 143, available 24 hours a day.",
+    blog6_tag:"New \u00b7 Read article", blog6_ttl:"Therapy in your own language in Switzerland: how to find it and what insurance covers", blog6_desc:"Why your own language helps, what basic insurance covers, where to look and what to watch for. No small print.",
+    blog5_tag:"Read article", blog5_ttl:"Parental burnout: when you have nothing left", blog5_desc:"When raising children leaves you with nothing left, and you feel guilty on top of it. What parental burnout is and why it weighs more far from home.",
     blog4_tag:"Read article", blog4_ttl:"Postpartum far from home: when there is no support network", blog4_desc:"Being a mother abroad without your family nearby has a special weight. Let\u2019s talk about what nobody tells you about postpartum as an expat.",
     blog_coming:"More articles on their way", blog_coming_sub:"Soon you will find reflections, resources and articles here to accompany you in your process.",
     book_tag:"Free first session", book_title:"Book your<br><em>30 minutes</em>",
@@ -909,7 +1047,16 @@ var T = {
     blog1_tag:"Lire l\u2019article", blog1_ttl:"TDAH chez l\u2019adulte : quand tout s\u2019\u00e9claire enfin", blog1_desc:"Comment reconna\u00eetre le TDAH \u00e0 l\u2019\u00e2ge adulte et pourquoi beaucoup de personnes arrivent au diagnostic apr\u00e8s des ann\u00e9es sans comprendre.",
     blog2_tag:"Lire l\u2019article", blog2_ttl:"Burnout : au-del\u00e0 de la fatigue", blog2_desc:"L\u2019\u00e9puisement qui ne part pas avec les vacances. Comment identifier le burnout et les premiers pas pour s\u2019en remettre.",
     blog3_tag:"Lire l\u2019article", blog3_ttl:"Le deuil migratoire dont personne ne parle", blog3_desc:"Quitter son pays n\u2019est pas seulement un changement d\u2019adresse. C\u2019est une perte qui m\u00e9rite d\u2019\u00eatre reconnue.",
-    blog5_tag:"Nouveau \u00b7 Lire l\u2019article", blog5_ttl:"Burn-out parental : quand on n\u2019en peut plus", blog5_desc:"Quand \u00e9lever ses enfants vous vide et qu\u2019en plus vous culpabilisez. Ce qu\u2019est le burn-out parental et pourquoi il p\u00e8se davantage loin de chez soi.",
+    faq_tag:"Questions fr\u00e9quentes", faq_title:"Ce qu\u2019on me<br><em>demande souvent</em>",
+    faq1_q:"Comment se passe la th\u00e9rapie en ligne\u00a0?", faq1_a:"Nous nous voyons en visio sur Google Meet. Il vous suffit d\u2019une connexion internet et d\u2019un endroit calme o\u00f9 parler librement. Pas de trajet\u00a0: vous vous connectez depuis chez vous, o\u00f9 que vous viviez.",
+    faq2_q:"Puis-je faire une th\u00e9rapie avec vous si je vis dans un autre pays\u00a0?", faq2_a:"Oui. J\u2019accompagne en ligne des personnes dans n\u2019importe quel pays. Lors de la r\u00e9servation, les horaires s\u2019affichent dans votre fuseau horaire.",
+    faq3_q:"Dans quelles langues ont lieu les s\u00e9ances\u00a0?", faq3_a:"En espagnol ou en anglais. Si c\u2019est plus simple pour vous, vous pouvez vous exprimer en fran\u00e7ais.",
+    faq4_q:"Comment se passe la premi\u00e8re s\u00e9ance\u00a0?", faq4_a:"Elle dure 30 minutes et elle est gratuite. Elle sert \u00e0 faire connaissance, \u00e0 ce que vous me racontiez ce qui vous am\u00e8ne et \u00e0 voir si cela vous convient. Sans engagement.",
+    faq5_q:"Sur quels sujets travaillez-vous\u00a0?", faq5_a:"Anxi\u00e9t\u00e9, d\u00e9pression, stress et burn-out, TDAH chez l\u2019adulte, deuil migratoire et adaptation \u00e0 un nouveau pays, maternit\u00e9 et post-partum, burn-out parental, estime de soi, relations et changements de vie.",
+    faq6_q:"Ce que je raconte est-il confidentiel\u00a0?", faq6_a:"Oui. Tout ce dont nous parlons reste entre nous, sous le secret professionnel. La politique de confidentialit\u00e9 explique comment je prot\u00e8ge vos donn\u00e9es.",
+    faq7_q:"Et si je traverse une crise\u00a0?", faq7_a:"La th\u00e9rapie en ligne n\u2019est pas un service d\u2019urgence. Si vous \u00eates en danger ou pensez \u00e0 vous faire du mal, appelez le 112 ou, en Suisse, La Main Tendue au 143, joignable 24\u00a0h sur 24.",
+    blog6_tag:"Nouveau \u00b7 Lire l\u2019article", blog6_ttl:"Faire une th\u00e9rapie dans sa langue en Suisse\u00a0: comment trouver et ce que couvre l\u2019assurance", blog6_desc:"Pourquoi sa langue aide, ce que couvre l\u2019assurance de base, o\u00f9 chercher et \u00e0 quoi faire attention. Sans petits caract\u00e8res.",
+    blog5_tag:"Lire l\u2019article", blog5_ttl:"Burn-out parental : quand on n\u2019en peut plus", blog5_desc:"Quand \u00e9lever ses enfants vous vide et qu\u2019en plus vous culpabilisez. Ce qu\u2019est le burn-out parental et pourquoi il p\u00e8se davantage loin de chez soi.",
     blog4_tag:"Lire l\u2019article", blog4_ttl:"Post-partum loin de chez soi : quand il n\u2019y a pas de filet", blog4_desc:"Devenir m\u00e8re \u00e0 l\u2019\u00e9tranger sans sa famille pr\u00e8s de soi a un poids particulier.",
     blog_coming:"D\u2019autres articles \u00e0 venir", blog_coming_sub:"Vous trouverez bient\u00f4t ici des r\u00e9flexions, des ressources et des articles pour vous accompagner.",
     book_tag:"Premi\u00e8re s\u00e9ance gratuite", book_title:"R\u00e9servez vos<br><em>30 minutes</em>",
@@ -933,7 +1080,7 @@ var T = {
   }
 };
 
-var lang = "es";
+var lang = document.documentElement.getAttribute("lang") || "es";
 
 function setLang(l) {
   lang = l;
@@ -1003,6 +1150,15 @@ function setLang(l) {
   txt("blog1-tag", t.blog1_tag); txt("blog1-ttl", t.blog1_ttl); txt("blog1-desc", t.blog1_desc);
   txt("blog2-tag", t.blog2_tag); txt("blog2-ttl", t.blog2_ttl); txt("blog2-desc", t.blog2_desc);
   txt("blog3-tag", t.blog3_tag); txt("blog3-ttl", t.blog3_ttl); txt("blog3-desc", t.blog3_desc);
+  txt("blog6-tag", t.blog6_tag); txt("blog6-ttl", t.blog6_ttl); txt("blog6-desc", t.blog6_desc);
+  txt("faq-tag", t.faq_tag); htm("faq-title", t.faq_title);
+  txt("faq1-q", t.faq1_q); txt("faq1-a", t.faq1_a);
+  txt("faq2-q", t.faq2_q); txt("faq2-a", t.faq2_a);
+  txt("faq3-q", t.faq3_q); txt("faq3-a", t.faq3_a);
+  txt("faq4-q", t.faq4_q); txt("faq4-a", t.faq4_a);
+  txt("faq5-q", t.faq5_q); txt("faq5-a", t.faq5_a);
+  txt("faq6-q", t.faq6_q); txt("faq6-a", t.faq6_a);
+  txt("faq7-q", t.faq7_q); txt("faq7-a", t.faq7_a);
   txt("blog5-tag", t.blog5_tag); txt("blog5-ttl", t.blog5_ttl); txt("blog5-desc", t.blog5_desc);
   txt("blog4-tag", t.blog4_tag); txt("blog4-ttl", t.blog4_ttl); txt("blog4-desc", t.blog4_desc);
   txt("blog-coming", t.blog_coming); txt("blog-coming-sub", t.blog_coming_sub);
@@ -1048,7 +1204,7 @@ function submitForm() {
     document.getElementById("success").style.display = "block";
   }, 600);
 }
-// Open the page in another language with ?lang=en or ?lang=fr (used by the blog)
+// Old ?lang=en / ?lang=fr links redirect to /en/ and /fr/
 function toggleNav(open) {
   var ul = document.getElementById("nav-links"), b = document.getElementById("nav-toggle");
   if (!ul || !b) return;
@@ -1059,7 +1215,7 @@ function toggleNav(open) {
 document.querySelectorAll("#nav-links a").forEach(function(a) { a.addEventListener("click", function() { toggleNav(false); }); });
 document.addEventListener("keydown", function(e) { if (e.key === "Escape") toggleNav(false); });
 document.addEventListener("click", function(e) { if (!e.target.closest("nav")) toggleNav(false); });
-(function() { try { var q = new URLSearchParams(window.location.search).get("lang"); if (q && T[q] && q !== "es") setLang(q); } catch (e) {} })();
+(function() { try { var q = new URLSearchParams(window.location.search).get("lang"); if ((q === "en" || q === "fr") && q !== lang) window.location.replace("/" + q + "/" + window.location.hash); } catch (e) {} })();
 </script>
 </body>
 </html>

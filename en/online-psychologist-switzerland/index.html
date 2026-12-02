@@ -28,7 +28,7 @@
   "url": "https://maluhia-psy.ch/en/online-psychologist-switzerland/",
   "inLanguage": "en",
   "description": "Online psychology sessions in Spanish or English for people living in Switzerland. Anxiety, depression, burnout, ADHD and life abroad. First session free.",
-  "dateModified": "2026-11-13",
+  "dateModified": "2026-12-02",
   "mainEntity": {
     "@type": "ProfessionalService",
     "name": "Maluhia",
@@ -57,6 +57,55 @@
       }
     ]
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are there Spanish-speaking psychologists in Switzerland?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, although they can be hard to find, especially outside Geneva or Zurich. I work online in Spanish and English with people all over Switzerland, so it doesn't matter which canton you live in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Swiss health insurance cover the sessions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Basic insurance (LAMal/KVG) doesn't cover them: they are paid privately. In the free first session I'll tell you about fees."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a referral from my doctor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You can book the free first session directly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I have therapy in Spanish or English even if I speak good French or German?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Of course. Many people get by well in the local language and still prefer to talk about what matters in their own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do if I need urgent help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call 144 in an emergency, or La Main Tendue / Die Dargebotene Hand on 143, available 24 hours a day."
+      }
+    }
+  ]
 }
 </script>
 <style>
@@ -164,17 +213,28 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
   .facts{grid-template-columns:1fr;padding:0 1.25rem}
 }
 
+.faq{max-width:680px;margin:0 auto;padding:1rem 1.5rem 1rem}
+.faq h2{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:400;color:var(--dark);margin:1.5rem 0 1rem;line-height:1.25}
+.faq details{border-bottom:1px solid var(--border)}
+.faq details:first-of-type{border-top:1px solid var(--border)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.05rem .25rem;font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--dark)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--sage)}
+.faq summary svg{flex-shrink:0;color:var(--sage);transition:transform .25s}
+.faq details[open] summary svg{transform:rotate(180deg)}
+.faq details p{font-size:16px;line-height:1.8;color:var(--mid);font-weight:300;padding:0 1rem 1.25rem .25rem}
+.faq details a{color:var(--sage)}
 </style>
 </head>
 <body>
 
 <nav>
-  <a class="nav-logo" href="/?lang=en">Maluhia</a>
+  <a class="nav-logo" href="/en/">Maluhia</a>
   <ul class="nav-links">
-    <li><a href="/?lang=en#sobre">About me</a></li>
-    <li><a href="/?lang=en#servicios">Services</a></li>
-    <li><a href="/?lang=en#blog">Blog</a></li>
-    <li><a href="/?lang=en#contacto">Contact</a></li>
+    <li><a href="/en/#sobre">About me</a></li>
+    <li><a href="/en/#servicios">Services</a></li>
+    <li><a href="/en/#blog">Blog</a></li>
+    <li><a href="/en/#contacto">Contact</a></li>
   </ul>
   <div class="nav-right">
     <div class="lang-sw"><a href="/psicologa-online-suiza/" hreflang="es" lang="es">ES</a><span class="lang-sep">|</span><a href="/en/online-psychologist-switzerland/" hreflang="en" lang="en" class="active" aria-current="page">EN</a><span class="lang-sep">|</span><a href="/fr/psychologue-en-ligne-suisse/" hreflang="fr" lang="fr">FR</a></div>
@@ -219,12 +279,36 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
 <p>I studied Psychology (bilingual programme) at the Universidad Complutense de Madrid and completed a Master's in Clinical Neuropsychology at the Universidad Pablo de Olavide. Recognition of my degree in Switzerland is in progress.</p>
   </article>
 
+  <section class="faq" id="faq">
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary><span>Are there Spanish-speaking psychologists in Switzerland?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <p>Yes, although they can be hard to find, especially outside Geneva or Zurich. I work online in Spanish and English with people all over Switzerland, so it doesn't matter which canton you live in.</p>
+    </details>
+    <details>
+      <summary><span>Does Swiss health insurance cover the sessions?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <p>Basic insurance (LAMal/KVG) doesn't cover them: they are paid privately. In the free first session I'll tell you about fees. <a href="/en/blog/therapy-in-your-language-switzerland/">I explain it in more detail in this article</a>.</p>
+    </details>
+    <details>
+      <summary><span>Do I need a referral from my doctor?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <p>No. You can book the free first session directly.</p>
+    </details>
+    <details>
+      <summary><span>Can I have therapy in Spanish or English even if I speak good French or German?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <p>Of course. Many people get by well in the local language and still prefer to talk about what matters in their own.</p>
+    </details>
+    <details>
+      <summary><span>What should I do if I need urgent help?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <p>Call 144 in an emergency, or La Main Tendue / Die Dargebotene Hand on 143, available 24 hours a day.</p>
+    </details>
+  </section>
+
   <aside class="post-cta">
     <p class="cta-tag">Free first session</p>
     <h2>Let’s talk, gently</h2>
     <p>A 30-minute video call to get to know each other, with no commitment. You choose the day and time that suit you.</p>
     <a class="btn-p" href="https://calendar.app.google/Pngg1ZBwZ26bki3w8" target="_blank" rel="noopener">See available times</a>
-    <a class="alt" href="/?lang=en#contacto">Or, if you prefer, write to me</a>
+    <a class="alt" href="/en/#contacto">Or, if you prefer, write to me</a>
   </aside>
 </main>
 
@@ -232,9 +316,9 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
   <span class="footer-logo">Maluhia</span>
   <span class="footer-copy">© 2026 Maluhia · Online psychology · maluhia-psy.ch</span>
   <div class="footer-nav">
-    <a href="/?lang=en#sobre">About me</a>
-    <a href="/?lang=en#blog">Blog</a>
-    <a href="/?lang=en#contacto">Contact</a>
+    <a href="/en/#sobre">About me</a>
+    <a href="/en/#blog">Blog</a>
+    <a href="/en/#contacto">Contact</a>
     <a href="/en/privacy/">Privacy</a>
   </div>
 </footer>
