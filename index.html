@@ -53,12 +53,7 @@
         "@type": "CollegeOrUniversity",
         "name": "Universidad Pablo de Olavide"
       }
-    ],
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "Colegiación profesional",
-      "name": "Psicóloga colegiada P-02055"
-    }
+    ]
   },
   "makesOffer": {
     "@type": "Offer",
@@ -568,7 +563,6 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
       <div class="cred-box">
         <p style="font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin-bottom:.75rem" id="cred-title">Acreditaciones</p>
         <div style="display:flex;flex-direction:column;gap:.6rem">
-          <div style="display:flex;gap:.6rem;align-items:flex-start"><span style="color:var(--sage);">•</span><p id="cred-col" style="font-size:13px;color:var(--mid);line-height:1.5;font-weight:300"><span style="font-weight:500;color:var(--dark)">Colegiada en España</span> · Nº P-02055 · Colegio Oficial de la Psicología de Las Palmas</p></div>
           <div style="display:flex;gap:.6rem;align-items:flex-start"><span style="color:var(--sage);">•</span><p id="cred-san" style="font-size:13px;color:var(--mid);line-height:1.5;font-weight:300"><span style="font-weight:500;color:var(--dark)">Acreditación sanitaria en España</span> · Servicio Canario de la Salud</p></div>
           <div style="display:flex;gap:.6rem;align-items:flex-start"><span style="color:var(--sage);">•</span><p id="cred-fsp" style="font-size:13px;color:var(--mid);line-height:1.5;font-weight:300"><span style="font-weight:500;color:var(--dark)">FSP Suiza</span> · Acreditación en trámites</p></div>
         </div>
@@ -761,7 +755,6 @@ var T = {
     f3n:"", f3s:"",
     f4n:"Formaci\u00f3n complementaria", f4s:"Mindfulness \u00b7 Neuroimagen \u00b7 Psicolog\u00eda positiva \u00b7 Coaching",
     cred_title:"Acreditaciones",
-    cred_col:"<span style=\"font-weight:500;color:var(--dark)\">Colegiada en Espa\u00f1a</span> \u00b7 N\u00ba P-02055 \u00b7 Colegio Oficial de la Psicolog\u00eda de Las Palmas",
     cred_san:"<span style=\"font-weight:500;color:var(--dark)\">Acreditaci\u00f3n sanitaria en Espa\u00f1a</span> \u00b7 Servicio Canario de la Salud",
     cred_fsp:"<span style=\"font-weight:500;color:var(--dark)\">FSP Suiza</span> \u00b7 Acreditaci\u00f3n en tr\u00e1mites",
     blog_tag:"Blog", blog_title:"Reflexiones y recursos<br><em>para acompa\u00f1arte</em>",
@@ -836,7 +829,6 @@ var T = {
     f3n:"", f3s:"",
     f4n:"Additional training", f4s:"Mindfulness \u00b7 Neuroimaging \u00b7 Positive psychology \u00b7 Coaching",
     cred_title:"Credentials",
-    cred_col:"<span style=\"font-weight:500;color:var(--dark)\">Registered psychologist in Spain</span> \u00b7 No. P-02055 \u00b7 Official College of Psychology of Las Palmas",
     cred_san:"<span style=\"font-weight:500;color:var(--dark)\">Healthcare accreditation in Spain</span> \u00b7 Canary Islands Health Service",
     cred_fsp:"<span style=\"font-weight:500;color:var(--dark)\">FSP Switzerland</span> \u00b7 Accreditation in progress",
     blog_tag:"Blog", blog_title:"Reflections and resources<br><em>to accompany you</em>",
@@ -911,7 +903,6 @@ var T = {
     f3n:"", f3s:"",
     f4n:"Formations compl\u00e9mentaires", f4s:"Mindfulness \u00b7 Neuroimagerie \u00b7 Psychologie positive \u00b7 Coaching",
     cred_title:"Accr\u00e9ditations",
-    cred_col:"<span style=\"font-weight:500;color:var(--dark)\">Psychologue inscrite en Espagne</span> \u00b7 N\u00b0 P-02055 \u00b7 Coll\u00e8ge officiel de psychologie de Las Palmas",
     cred_san:"<span style=\"font-weight:500;color:var(--dark)\">Accr\u00e9ditation sanitaire en Espagne</span> \u00b7 Service canarien de la sant\u00e9",
     cred_fsp:"<span style=\"font-weight:500;color:var(--dark)\">FSP Suisse</span> \u00b7 Accr\u00e9ditation en cours",
     blog_tag:"Blog", blog_title:"R\u00e9flexions et ressources<br><em>pour vous accompagner</em>",
@@ -1005,7 +996,6 @@ function setLang(l) {
   txt("f3n", t.f3n); txt("f3s", t.f3s);
   txt("f4n", t.f4n); txt("f4s", t.f4s);
   txt("cred-title", t.cred_title);
-  var cc = document.getElementById("cred-col"); if (cc) cc.innerHTML = t.cred_col;
   var cf = document.getElementById("cred-fsp"); if (cf) cf.innerHTML = t.cred_fsp;
   var cs = document.getElementById("cred-san"); if (cs) cs.innerHTML = t.cred_san;
   // blog
