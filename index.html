@@ -154,6 +154,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem
 .nav-links{display:flex;gap:2rem;list-style:none}
 .nav-links a{font-size:11px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);text-decoration:none;transition:color .2s}
 .nav-links a:hover{color:var(--sage)}
+@media (max-width:1380px){.nav-links{gap:1.35rem}}
 .nav-right{display:flex;align-items:center;gap:14px}
 .lang-sw{display:flex;align-items:center;gap:5px}
 .lang-btn{background:none;border:none;cursor:pointer;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;letter-spacing:.1em;padding:3px 4px;color:var(--muted);transition:color .2s}
@@ -297,7 +298,7 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
 .footer-nav a{font-size:12px;color:var(--mid);text-decoration:none}
 .footer-nav a:hover{color:var(--sage)}
 
-@media (max-width: 1180px) {
+@media (max-width: 1240px) {
   .nav-links {display: none;}
   .nav-toggle {display: flex;}
   .nav-links.open {display: flex; flex-direction: column; gap: 0; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--border); box-shadow: 0 12px 24px rgba(42,42,40,.08); padding: .25rem 3rem .75rem;}
@@ -387,6 +388,7 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
     <li><a href="#sobre" id="n-about">Sobre mí</a></li>
     <li><a href="#como-funciona" id="n-how">Cómo funciona</a></li>
     <li><a href="#servicios" id="n-svc">Servicios</a></li>
+    <li><a href="psicologa-online-suiza/" id="n-ch" data-href-es="psicologa-online-suiza/" data-href-en="en/online-psychologist-switzerland/" data-href-fr="fr/psychologue-en-ligne-suisse/">En Suiza</a></li>
     <li><a href="#areas" id="n-areas">Áreas</a></li>
     <li><a href="#formacion" id="n-form">Formación</a></li>
     <li><a href="#blog" id="n-blog">Blog</a></li>
@@ -667,7 +669,7 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
         <div class="blog-card-img"><img src="img/blog/psicologo-en-espanol-en-suiza-card.jpg" alt="Surfistas esperando olas en el mar al amanecer" loading="lazy" width="800" height="400"></div>
         <div class="blog-card-body">
           <p class="blog-tag" id="blog6-tag">Leer artículo</p>
-          <p class="blog-ttl" id="blog6-ttl">Psicólogo en español en Suiza: lo que nadie te cuenta</p>
+          <p class="blog-ttl" id="blog6-ttl">Terapia en tu idioma viviendo en Suiza: lo que nadie te cuenta</p>
           <p class="blog-desc" id="blog6-desc">Cómo se empieza terapia en Suiza, qué suele frenarnos al pedir ayuda lejos de casa y cómo saber si encajas con alguien.</p>
         </div>
       </a>
@@ -829,6 +831,7 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
   <nav class="footer-nav">
     <a href="#sobre" id="fn-about">Sobre mí</a>
     <a href="#servicios" id="fn-svc">Servicios</a>
+    <a href="psicologa-online-suiza/" id="fn-ch" data-href-es="psicologa-online-suiza/" data-href-en="en/online-psychologist-switzerland/" data-href-fr="fr/psychologue-en-ligne-suisse/">En Suiza</a>
     <a href="#formacion" id="fn-form">Formación</a>
     <a href="#contacto" id="fn-contact">Contacto</a>
     <a href="privacidad/" id="fn-privacy" data-href-es="privacidad/" data-href-en="en/privacy/" data-href-fr="fr/confidentialite/">Privacidad</a>
@@ -838,7 +841,7 @@ footer{padding:2.25rem 3rem;border-top:1px solid var(--border);display:flex;just
 <script>
 var T = {
   es: {
-    n_about:"Sobre m\u00ed", n_how:"C\u00f3mo funciona", n_svc:"Servicios", n_areas:"\u00c1reas", n_form:"Formaci\u00f3n", n_blog:"Blog", n_contact:"Contacto", n_cta:"Reservar sesi\u00f3n",
+    n_about:"Sobre m\u00ed", n_how:"C\u00f3mo funciona", n_svc:"Servicios", n_ch:"En Suiza", n_areas:"\u00c1reas", n_form:"Formaci\u00f3n", n_blog:"Blog", n_contact:"Contacto", n_cta:"Reservar sesi\u00f3n",
     hero_tag:"Terapia psicol\u00f3gica online \u00b7 En espa\u00f1ol",
     hero_h1:"Un espacio para<br><em>volver a ti</em>",
     hero_body:"Maluhia es una palabra hawaiana que susurra suavemente lo que tantas veces necesitamos y no sabemos nombrar: un momento de paz, un lugar sin juicio, una tregua con uno mismo.",
@@ -898,7 +901,7 @@ var T = {
     faq6_q:"\u00bfLo que cuento es confidencial?", faq6_a:"S\u00ed. Todo lo que hablamos queda entre t\u00fa y yo, bajo secreto profesional. En la pol\u00edtica de privacidad te explico c\u00f3mo cuido tus datos.",
     faq7_q:"\u00bfY si estoy pasando por una crisis?", faq7_a:"La terapia online no es un servicio de urgencias. Si est\u00e1s en peligro o piensas en hacerte da\u00f1o, llama al 112. En Espa\u00f1a tienes tambi\u00e9n el 024 y en Suiza La Main Tendue (143), los dos atienden las 24 horas.",
     blog7_tag:"Nuevo \u00b7 Leer art\u00edculo", blog7_ttl:"Navidad lejos de casa: echar de menos tambi\u00e9n es querer", blog7_desc:"Por qu\u00e9 las fiestas remueven tanto cuando vives lejos y algunas ideas sencillas para vivirlas con m\u00e1s calma.",
-    blog6_tag:"Leer art\u00edculo", blog6_ttl:"Psic\u00f3logo en espa\u00f1ol en Suiza: lo que nadie te cuenta", blog6_desc:"C\u00f3mo se empieza terapia en Suiza, qu\u00e9 suele frenarnos al pedir ayuda lejos de casa y c\u00f3mo saber si encajas con alguien.",
+    blog6_tag:"Leer art\u00edculo", blog6_ttl:"Terapia en tu idioma viviendo en Suiza: lo que nadie te cuenta", blog6_desc:"C\u00f3mo se empieza terapia en Suiza, qu\u00e9 suele frenarnos al pedir ayuda lejos de casa y c\u00f3mo saber si encajas con alguien.",
     blog5_tag:"Leer art\u00edculo", blog5_ttl:"Burnout parental: cuando ya no puedes m\u00e1s", blog5_desc:"Cuando criar te deja sin nada y encima te sientes culpable. Qu\u00e9 es el burnout parental y por qu\u00e9 pesa m\u00e1s cuando cr\u00edas lejos de casa.",
     blog4_tag:"Leer art\u00edculo", blog4_ttl:"Postparto lejos de casa: cuando no hay red", blog4_desc:"Ser madre en el extranjero sin tu familia cerca tiene un peso especial. Hablemos de lo que nadie cuenta del postparto como expatriada.",
     blog_coming:"M\u00e1s art\u00edculos en camino", blog_coming_sub:"Pronto encontrar\u00e1s aqu\u00ed reflexiones, recursos y art\u00edculos para acompa\u00f1arte en tu proceso.",
@@ -922,7 +925,7 @@ var T = {
     mail_subj:"Consulta Maluhia"
   },
   en: {
-    n_about:"About me", n_how:"How it works", n_svc:"Services", n_areas:"Areas", n_form:"Background", n_blog:"Blog", n_contact:"Contact", n_cta:"Book a session",
+    n_about:"About me", n_how:"How it works", n_svc:"Services", n_ch:"In Switzerland", n_areas:"Areas", n_form:"Background", n_blog:"Blog", n_contact:"Contact", n_cta:"Book a session",
     hero_tag:"Online therapy \u00b7 Spanish & English",
     hero_h1:"A space to<br><em>return to yourself</em>",
     hero_body:"Maluhia is a Hawaiian word that gently whispers what we so often need and cannot name: a moment of peace, a place without judgment, a truce with oneself.",
@@ -1006,7 +1009,7 @@ var T = {
     mail_subj:"Maluhia enquiry"
   },
   fr: {
-    n_about:"Qui suis-je", n_how:"Comment \u00e7a marche", n_svc:"Services", n_areas:"Domaines", n_form:"Formation", n_blog:"Blog", n_contact:"Contact", n_cta:"Prendre rendez-vous",
+    n_about:"Qui suis-je", n_how:"Comment \u00e7a marche", n_svc:"Services", n_ch:"En Suisse", n_areas:"Domaines", n_form:"Formation", n_blog:"Blog", n_contact:"Contact", n_cta:"Prendre rendez-vous",
     hero_tag:"Th\u00e9rapie en ligne \u00b7 Espagnol et anglais",
     hero_h1:"Un espace pour<br><em>revenir \u00e0 soi</em>",
     hero_body:"Maluhia est un mot hawa\u00efen qui signifie la paix int\u00e9rieure, la s\u00e9r\u00e9nit\u00e9, le retour \u00e0 soi. Ce mot murmure doucement ce dont nous avons si souvent besoin sans savoir le nommer : un moment de paix, un lieu sans jugement, une tr\u00eave avec soi-m\u00eame.",
@@ -1103,7 +1106,7 @@ function setLang(l) {
   function htm(id, v) { var e = document.getElementById(id); if (e && v !== undefined) e.innerHTML = v; }
   function ph(id, v) { var e = document.getElementById(id); if (e && v !== undefined) e.placeholder = v; }
   // nav
-  txt("n-about", t.n_about); txt("n-how", t.n_how); txt("n-svc", t.n_svc);
+  txt("n-about", t.n_about); txt("n-how", t.n_how); txt("n-svc", t.n_svc); txt("n-ch", t.n_ch); txt("fn-ch", t.n_ch);
   txt("n-areas", t.n_areas); txt("n-form", t.n_form); txt("n-blog", t.n_blog);
   txt("n-contact", t.n_contact); txt("n-cta", t.n_cta);
   var nt = document.getElementById("nav-toggle"); if (nt) nt.setAttribute("aria-label", l === "es" ? "Menú" : "Menu");
