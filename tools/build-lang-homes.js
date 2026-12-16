@@ -11,9 +11,9 @@ const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://maluhia-psy.ch';
 const HEAD = {
   en: {
-    title: 'Online psychologist in Spanish and English · Maluhia · Free first session',
+    title: 'Online therapist in English and Spanish · Maluhia · Free first session',
     desc: 'Psychologist and neuropsychologist offering online therapy in Spanish and English. Anxiety, depression, ADHD in adults, burnout, life abroad and postpartum. Free first session.',
-    ogTitle: 'Online psychologist in Spanish and English · Maluhia',
+    ogTitle: 'Online therapist in English and Spanish · Maluhia',
     ogDesc: 'Online therapy in Spanish and English, wherever you live. Free 30-minute first session.',
     locale: 'en_GB',
     jobTitle: 'Psychologist and neuropsychologist',
